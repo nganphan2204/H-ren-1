@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsch Übung: Einheit 1 Transcript</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; background-color: #f9f9f9; padding: 20px; display: flex; justify-content: center; }
+        .container { max-width: 800px; width: 100%; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); cursor: pointer; }
+        h1 { color: #333; text-align: center; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .section-header { font-weight: bold; color: #2c3e50; margin-top: 25px; font-size: 1.2em; text-decoration: underline; }
+        .sentence-wrapper { margin-bottom: 8px; display: none; line-height: 1.6; }
+        .german-text { cursor: pointer; color: #333; transition: color 0.2s; }
+        .german-text:hover { color: #007bff; }
+        .translation { color: #28a745; font-style: italic; margin-left: 10px; display: none; font-size: 0.95em; }
+        .instruction { font-style: italic; color: #666; text-align: center; margin-bottom: 20px; }
+    </style>
+</head>
+<body onclick="showNextSentence()">
+
+    <div class="container">
+        <h1>Einheit 1 - Hören Teil 1</h1>
+        <p class="instruction">(Klicken Sie auf den Bildschirm für den nächsten Satz. Klicken Sie auf den Text für die Übersetzung.)</p>
+
+        <div class="section-header sentence-wrapper">Beispiel</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören eine Nachricht auf dem Anrufbeantworter:</span><span class="translation">Bạn đang nghe một tin nhắn trong máy ghi âm:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Hallo Peter, hier ist Sebastian. Wir wollten uns doch morgen zum Schachspielen treffen.</span><span class="translation">Chào Peter, Sebastian đây. Chúng ta đã định gặp nhau ngày mai để chơi cờ.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Ich liege gerade im Bett und habe Fieber. Das heißt, dass unser Treffen leider ausfällt.</span><span class="translation">Tớ đang nằm giường và bị sốt. Nghĩa là cuộc hẹn của chúng ta đáng tiếc là bị hủy.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Ich habe keine Ahnung, wie ich krank geworden bin. Ich vermute, dass ich mich am Wochenende erkältet habe.</span><span class="translation">Tớ không biết tại sao mình lại bị ốm. Tớ đoán là tớ đã bị cảm lạnh vào cuối tuần.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Wenn ich wieder gesund bin, machen wir aus, wann wir uns zu unserem Schachspiel treffen. Tschüss!</span><span class="translation">Khi nào tớ khỏe lại, chúng ta sẽ thỏa thuận khi nào gặp nhau chơi cờ. Chào nhé!</span></div>
+
+        <div class="section-header sentence-wrapper">Nummer 1</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören eine Nachricht auf dem Anrufbeantworter:</span><span class="translation">Bạn đang nghe một tin nhắn trong máy ghi âm:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Hallo Christian, hier ist Katja. Ich habe dich im Büro angerufen, aber du warst gerade bei einer Besprechung.</span><span class="translation">Chào Christian, Katja đây. Tớ đã gọi cho cậu ở văn phòng, nhưng cậu đang bận họp.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Meine Eltern besuchen mich übers Wochenende doch nicht, wie sie geplant hatten.</span><span class="translation">Bố mẹ tớ cuối tuần này không đến thăm tớ như họ đã định nữa.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Das ist zwar schade, aber jetzt können wir beide etwas gemeinsam unternehmen, wenn du nichts anderes vorhast.</span><span class="translation">Dù hơi tiếc, nhưng giờ hai đứa mình có thể làm gì đó cùng nhau nếu cậu không có kế hoạch khác.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Das Wetter soll die nächsten Tage ja gut sein und ich dachte, dass wir an den Bodensee fahren.</span><span class="translation">Thời tiết mấy ngày tới nghe nói sẽ đẹp và tớ nghĩ chúng ta có thể đi hồ Bodensee.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Das wollten wir doch schon lange mal machen. Wenn du nach Haus kommst, ruf mich an! Tschüss!</span><span class="translation">Chúng ta đã muốn làm việc đó từ lâu rồi. Khi nào về nhà thì gọi tớ nhé! Chào nhé!</span></div>
+
+        <div class="section-header sentence-wrapper">Nummer 2</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören eine Nachricht auf dem Anrufbeantworter:</span><span class="translation">Bạn đang nghe một tin nhắn trong máy ghi âm:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Guten Tag, Frau Bergstein, Wolfgang Schreiner vom Bundesbahn-Fundbüro in Stuttgart am Apparat.</span><span class="translation">Chào bà Bergstein, tôi là Wolfgang Schreiner từ văn phòng tìm đồ thất lạc của đường sắt liên bang tại Stuttgart.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Nach Ihrer letzten Fahrt am 25.6. mit unserem Schnellzug von Frankfurt nach Stuttgart haben Sie den Verlust eines kleinen Koffers gemeldet.</span><span class="translation">Sau chuyến đi cuối của bà vào ngày 25.6 bằng tàu tốc hành từ Frankfurt đến Stuttgart, bà đã báo mất một chiếc vali nhỏ.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Es wurde bei uns vom Schaffner abgegeben. Sie haben ihn wohl beim Aussteigen liegen lassen.</span><span class="translation">Nó đã được nhân viên soát vé nộp lại cho chúng tôi. Chắc bà đã để quên nó khi xuống tàu.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie können ihn montags bis freitags von 9 bis 18 Uhr abholen. Bringen Sie bitte Ihren Ausweis mit.</span><span class="translation">Bà có thể đến nhận từ thứ Hai đến thứ Sáu, từ 9h đến 18h. Vui lòng mang theo chứng minh thư.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Bei Rückfragen rufen Sie uns an. Vielen Dank und auf Wiederhören.</span><span class="translation">Nếu có thắc mắc xin hãy gọi lại. Xin cảm ơn và chào bà.</span></div>
+
+        <div class="section-header sentence-wrapper">Nummer 3</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören einen Aufruf im Radio:</span><span class="translation">Bạn đang nghe một lời kêu gọi trên đài:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Die Bürgerinitiative „Kein Haus am Dom“ ruft alle Bürger zur Unterschriftensammlung gegen die geplante Bebauung an der Südseite des Doms auf.</span><span class="translation">Sáng kiến công dân "Không xây nhà tại Nhà thờ lớn" kêu gọi mọi người dân ký tên phản đối kế hoạch xây dựng ở phía nam nhà thờ.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Die Mitglieder der Initiative sind am Samstag von 10 bis 18 Uhr in der Fußgängerzone.</span><span class="translation">Các thành viên của sáng kiến sẽ có mặt vào thứ Bảy từ 10h đến 18h tại khu phố đi bộ.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">An den zu diesem Zweck aufgestellten Tischen können sich die Bürger über die Initiative informieren und mit ihren Unterschriften gegen den Bau neuer Häuser am Dom protestieren.</span><span class="translation">Tại các bàn được dựng lên, người dân có thể tìm hiểu thông tin và ký tên phản đối việc xây dựng nhà mới tại Nhà thờ lớn.</span></div>
+
+        <div class="section-header sentence-wrapper">Nummer 4</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören eine Durchsage im Radio:</span><span class="translation">Bạn đang nghe một thông báo trên đài:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Achtung Autofahrer! Wegen des Schneefalls und des plötzlichen Kälteeinbruchs wird in der Nacht vom Samstag auf Sonntag mit Glatteisbildung gerechnet.</span><span class="translation">Chú ý các tài xế! Do tuyết rơi và đợt rét đột ngột, dự kiến sẽ có băng trơn vào đêm thứ Bảy rạng sáng Chủ Nhật.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Die Fahrer werden davor gewarnt, schnell zu fahren.</span><span class="translation">Các lái xe được cảnh báo không nên chạy nhanh.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie sollen genügend Abstand halten und vorsichtig bremsen, um nicht ins Rutschen oder Schleudern zu kommen.</span><span class="translation">Họ nên giữ đủ khoảng cách và phanh cẩn thận để tránh bị trượt hoặc văng xe.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Schneeketten werden auch empfohlen. Falls es nicht unbedingt nötig ist, sollte das Auto am besten gar nicht benutzt werden.</span><span class="translation">Xích đi tuyết cũng được khuyến khích. Nếu không thực sự cần thiết, tốt nhất không nên sử dụng xe hơi.</span></div>
+
+        <div class="section-header sentence-wrapper">Nummer 5</div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Sie hören einen Aufruf im Radio:</span><span class="translation">Bạn đang nghe một lời kêu gọi trên đài:</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Liebe Zuhörerinnen, liebe Zuhörer! Die Polizei bittet Sie um Ihre Hilfe.</span><span class="translation">Quý thính giả thân mến! Cảnh sát đang yêu cầu sự giúp đỡ của quý vị.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Am Samstag, gegen 11 Uhr ist ein schwerer Unfall an der Ecke Karl-Marx- und Ludwigstraße passiert, wobei ein Radfahrer schwer verletzt worden ist.</span><span class="translation">Vào thứ Bảy, khoảng 11 giờ, một vụ tai nạn nghiêm trọng đã xảy ra tại góc đường Karl-Marx và Ludwig, khiến một người đi xe đạp bị thương nặng.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Ein Autofahrer ist auf der Karl-Marx-Straße gefahren und wollte plötzlich in die Ludwigstraße biegen, ohne vorher zu prüfen, ob Radfahrer auf dem Radweg fuhren.</span><span class="translation">Một tài xế ô tô đang đi trên đường Karl-Marx và đột ngột muốn rẽ vào đường Ludwig mà không kiểm tra xem có người đi xe đạp trên làn đường ưu tiên không.</span></div>
+        <div class="sentence-wrapper"><span class="german-text" onclick="toggleTr(event, this)">Dabei hat er einen achtjährigen Radfahrer erfasst und schwer verletzt. Augenzeugen werden gebeten, sich bei der Polizei zu melden.</span><span class="translation">Trong lúc đó, ông ta đã va chạm với một người đi xe đạp 8 tuổi và gây thương tích nặng. Các nhân chứng được yêu cầu trình báo với cảnh sát.</span></div>
+    </div>
+
+    <script>
+        let currentIdx = 0;
+        const allItems = document.querySelectorAll('.sentence-wrapper');
+
+        function showNextSentence() {
+            if (currentIdx < allItems.length) {
+                allItems[currentIdx].style.display = 'block';
+                currentIdx++;
+            }
+        }
+
+        function toggleTr(e, element) {
+            e.stopPropagation(); // Ngăn việc hiện câu tiếp theo khi chỉ muốn xem dịch
+            const trans = element.nextElementSibling;
+            if (trans.style.display === 'inline') {
+                trans.style.display = 'none';
+            } else {
+                trans.style.display = 'inline';
+            }
+        }
+    </script>
+</body>
+</html>
